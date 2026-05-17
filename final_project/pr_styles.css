@@ -356,7 +356,7 @@ button:hover {
   margin-top: 60px;
   display: grid;
   grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
-  gap: 30px;
+  gap: 40px;
 }
 
 #footer-container h3 {
